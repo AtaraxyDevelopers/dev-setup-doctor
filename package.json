@@ -1,6 +1,6 @@
 {
   "name": "@ataraxydevelopers/dev-setup-doctor",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Diagnose project setup problems with actionable, secret-safe checks.",
   "type": "module",
   "engines": {
